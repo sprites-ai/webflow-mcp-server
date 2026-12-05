@@ -3,7 +3,7 @@
   "name": "ai.sprites/webflow",
   "title": "Webflow by Sprites",
   "description": "Webflow for AI agents: researched CMS posts, page metadata and copy edits, each approved.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/webflow",
   "repository": {
     "url": "https://github.com/sprites-ai/webflow-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/webflow-mcp-server/releases/download/v1.1.0/webflow-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "c3ab15f405a80846649d4a107d1b3b56aeedcd70d185b901c5c6896f96d0582c",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
